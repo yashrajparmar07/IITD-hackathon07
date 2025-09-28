@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MindCare - Your Mental Wellness Journey</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet"> <!-- AOS CSS -->
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="nav-brand">
+                    <h2>MindCare</h2>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#" onclick="showPage('home')">Home</a></li>
+                    <li><a href="#" onclick="showPage('about')">About</a></li>
+                    <li><a href="#" onclick="showPage('resources')">Resources</a></li>
+                    <li><a href="#" onclick="showPage('contact')">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Landing Page -->
+    <div id="home-page" class="page active">
+        <div class="hero-section">
+            <div class="container">
+                <div class="hero-content" data-aos="fade-up">
+                    <h1 class="hero-title">Your Mental Wellness Journey Starts Here</h1>
+                    <p class="hero-subtitle">Get personalized support based on your current mental state</p>
+                    <button class="btn btn--primary btn--lg" onclick="showPage('assessment')">Start Assessment</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="features-section">
+            <div class="container">
+                <h2 class="section-title" data-aos="fade-up">How We Support You</h2>
+                <div class="features-grid">
+                    <div class="feature-card card" onclick="showPage('assessment')" data-aos="fade-up" data-aos-delay="100">
+                        <div class="card__body">
+                            <h3>Quick Assessment</h3>
+                            <p>Take our PHQ-9 screening to understand your current mental health state</p>
+                        </div>
+                    </div>
+                    <div class="feature-card card" onclick="showPage('results')" data-aos="fade-up" data-aos-delay="200">
+                        <div class="card__body">
+                            <h3>Personalized Recommendations</h3>
+                            <p>Receive tailored suggestions based on your assessment results</p>
+                        </div>
+                    </div>
+                    <div class="feature-card card" onclick="showPage('community')" data-aos="fade-up" data-aos-delay="300">
+                        <div class="card__body">
+                            <h3>Community Support</h3>
+                            <p>Connect with local support groups and wellness activities</p>
+                        </div>
+                    </div>
+                    <div class="feature-card card" onclick="showPage('audio-therapy')" data-aos="fade-up" data-aos-delay="400">
+                        <div class="card__body">
+                            <h3>Therapeutic Resources</h3>
+                            <p>Access audio therapy, crisis support, and professional help</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- About Page -->
+    <div id="about-page" class="page hidden">
+        <div class="container">
+            <div class="about-container">
+                <h1 data-aos="fade-up">About MindCare</h1>
+                <div class="about-content">
+                    <div class="about-section" data-aos="fade-right">
+                        <h3>Our Mission</h3>
+                        <p>MindCare is dedicated to providing accessible, evidence-based mental health resources and support to individuals on their wellness journey. We believe that mental health care should be available to everyone, regardless of their circumstances.</p>
+                    </div>
+                    <div class="about-section" data-aos="fade-left">
+                        <h3>What We Offer</h3>
+                        <ul>
+                            <li>Professional PHQ-9 depression screening assessments</li>
+                            <li>Personalized recommendations based on your mental health state</li>
+                            <li>Binaural beats audio therapy for relaxation and mood enhancement</li>
+                            <li>Community support group connections</li>
+                            <li>Crisis intervention resources and emergency support</li>
+                            <li>Professional therapist directory and referrals</li>
+                        </ul>
+                    </div>
+                    <div class="about-section" data-aos="fade-up">
+                        <h3>Evidence-Based Approach</h3>
+                        <p>Our assessment tools are based on clinically validated instruments like the PHQ-9, used by healthcare professionals worldwide. All recommendations are grounded in current mental health research and best practices.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Resources Page -->
+    <div id="resources-page" class="page hidden">
+        <div class="container">
+            <div class="resources-container">
+                <h1 data-aos="fade-up">Mental Health Resources</h1>
+                <div class="resources-content">
+                    <div class="resource-category" data-aos="fade-right">
+                        <h3>Crisis Support</h3>
+                        <div class="resource-list">
+                            <div class="resource-item card" data-aos="zoom-in" data-aos-delay="100">
+                                <div class="card__body">
+                                    <h4>National Suicide Prevention Lifeline</h4>
+                                    <p>24/7 free and confidential support for people in distress</p>
+                                    <strong>988</strong>
+                                </div>
+                            </div>
+                            <div class="resource-item card" data-aos="zoom-in" data-aos-delay="200">
+                                <div class="card__body">
+                                    <h4>Crisis Text Line</h4>
+                                    <p>Free, confidential support via text message</p>
+                                    <strong>Text HOME to 741741</strong>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="resource-category" data-aos="fade-left">
+                        <h3>Educational Resources</h3>
+                        <div class="resource-list">
+                            <div class="resource-item card" data-aos="zoom-in" data-aos-delay="100">
+                                <div class="card__body">
+                                    <h4>Understanding Depression</h4>
+                                    <p>Learn about symptoms, causes, and treatment options for depression</p>
+                                </div>
+                            </div>
+                            <div class="resource-item card" data-aos="zoom-in" data-aos-delay="200">
+                                <div class="card__body">
+                                    <h4>Anxiety Management Techniques</h4>
+                                    <p>Practical strategies for managing anxiety in daily life</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="resource-category" data-aos="fade-up">
+                        <h3>Self-Care Tools</h3>
+                        <div class="resource-list">
+                            <div class="resource-item card" data-aos="zoom-in" data-aos-delay="100">
+                                <div class="card__body">
+                                    <h4>Mindfulness Exercises</h4>
+                                    <p>Guided meditation and breathing exercises for stress relief</p>
+                                    </div>
+                            </div>
+                            <div class="resource-item card" data-aos="zoom-in" data-aos-delay="200">
+                                <div class="card__body">
+                                    <h4>Mood Tracking</h4>
+                                    <p>Tools to monitor and understand your emotional patterns</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact Page -->
+    <div id="contact-page" class="page hidden">
+        <div class="container">
+            <div class="contact-container">
+                <h1 data-aos="fade-up">Contact Us</h1>
+                <div class="contact-content">
+                    <div class="contact-info" data-aos="fade-right">
+                        <h3>Get Support</h3>
+                        <p>If you're experiencing a mental health crisis, please reach out for immediate help:</p>
+                        <div class="contact-emergency card" data-aos="zoom-in">
+                            <div class="card__body">
+                                <h4>Emergency Support</h4>
+                                <p><strong>Crisis Hotline:</strong> 988</p>
+                                <p><strong>Emergency Services:</strong> 911</p>
+                                <p><strong>Crisis Text:</strong> Text HOME to 741741</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-form" data-aos="fade-left">
+                        <h3>Send Us a Message</h3>
+                        <form class="form">
+                            <div class="form-group">
+                                <label class="form-label">Your Name</label>
+                                <input type="text" class="form-control" placeholder="Enter your name">
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">Email Address</label>
+                                <input type="email" class="form-control" placeholder="Enter your email">
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">Subject</label>
+                                <select class="form-control">
+                                    <option>General Inquiry</option>
+                                    <option>Technical Support</option>
+                                    <option>Resource Suggestion</option>
+                                    <option>Feedback</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">Message</label>
+                                <textarea class="form-control" rows="5" placeholder="Your message..."></textarea>
+                            </div>
+                            <button type="submit" class="btn btn--primary">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Assessment Page -->
+    <div id="assessment-page" class="page hidden">
+        <div class="container">
+            <div class="assessment-container">
+                <div class="progress-section" data-aos="fade-up">
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="progressFill"></div>
+                    </div>
+                    <p class="progress-text" id="progressText">Question 1 of 9</p>
+                </div>
+
+                <div class="question-card card" data-aos="zoom-in">
+                    <div class="card__body">
+                        <h3 id="questionText">Loading question...</h3>
+                        <p class="question-subtitle">Over the last 2 weeks, how often have you been bothered by:</p>
+                        
+                        <div class="answer-options" id="answerOptions">
+                            <!-- Options will be generated by JavaScript -->
+                        </div>
+                    </div>
+                </div>
+
+                <div class="navigation-buttons" data-aos="fade-up">
+                    <button class="btn btn--outline" id="prevBtn" onclick="previousQuestion()" disabled>Previous</button>
+                    <button class="btn btn--primary" id="nextBtn" onclick="nextQuestion()" disabled>Next</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Results Page -->
+    <div id="results-page" class="page hidden">
+        <div class="container">
+            <div class="results-container">
+                <div class="score-section" data-aos="fade-down">
+                    <div class="score-card card">
+                        <div class="card__body">
+                            <h2>Your Assessment Results</h2>
+                            <div class="score-display">
+                                <div class="score-number" id="totalScore">0</div>
+                                <div class="score-details">
+                                    <div class="severity-level" id="severityLevel">Minimal depression</div>
+                                    <div class="score-range" id="scoreRange">1-4 range</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="recommendations-section">
+                    <h3 data-aos="fade-up">Personalized Recommendations</h3>
+                    <div class="recommendations-grid" id="recommendationsGrid">
+                        <!-- Recommendations will be generated by JavaScript -->
+                    </div>
+                </div>
+
+                <div class="action-buttons" data-aos="fade-up">
+                    <button class="btn btn--primary" onclick="showPage('audio-therapy')">Try Audio Therapy</button>
+                    <button class="btn btn--outline" onclick="showPage('community')">Find Community Support</button>
+                    <button class="btn btn--outline" onclick="showPage('crisis')">Crisis Resources</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Audio Therapy Page -->
+    <div id="audio-therapy-page" class="page hidden">
+        <div class="container">
+            <div class="therapy-container">
+                <h2 data-aos="fade-down">Binaural Beats Audio Therapy</h2>
+                <p data-aos="fade-down" data-aos-delay="100">Select a frequency to begin your therapeutic audio session</p>
+
+                <div class="beats-grid">
+                    <div class="beat-card card" data-type="Delta" data-aos="zoom-in" data-aos-delay="100">
+                        <div class="card__body">
+                            <h3>Delta Waves</h3>
+                            <p class="frequency">1-4 Hz</p>
+                            <p class="benefits">Deep sleep, healing, pain relief</p>
+                            <button class="btn btn--primary btn--full-width" onclick="playBeat('Delta')">Play Delta</button>
+                        </div>
+                    </div>
+                    <div class="beat-card card" data-type="Theta" data-aos="zoom-in" data-aos-delay="200">
+                        <div class="card__body">
+                            <h3>Theta Waves</h3>
+                            <p class="frequency">4-8 Hz</p>
+                            <p class="benefits">Meditation, creativity, stress relief</p>
+                            <button class="btn btn--primary btn--full-width" onclick="playBeat('Theta')">Play Theta</button>
+                        </div>
+                    </div>
+                    <div class="beat-card card" data-type="Alpha" data-aos="zoom-in" data-aos-delay="300">
+                        <div class="card__body">
+                            <h3>Alpha Waves</h3>
+                            <p class="frequency">8-13 Hz</p>
+                            <p class="benefits">Relaxation, focus, anxiety reduction</p>
+                            <button class="btn btn--primary btn--full-width" onclick="playBeat('Alpha')">Play Alpha</button>
+                        </div>
+                    </div>
+                    <div class="beat-card card" data-type="Beta" data-aos="zoom-in" data-aos-delay="400">
+                        <div class="card__body">
+                            <h3>Beta Waves</h3>
+                            <p class="frequency">13-30 Hz</p>
+                            <p class="benefits">Alertness, concentration, cognitive enhancement</p>
+                            <button class="btn btn--primary btn--full-width" onclick="playBeat('Beta')">Play Beta</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="player-controls card hidden" id="playerControls" data-aos="fade-up">
+                    <div class="card__body">
+                        <div class="now-playing">
+                            <h4 id="nowPlayingText">Now Playing: Delta Waves</h4>
+                        </div>
+                        <div class="controls">
+                            <button class="btn btn--outline" id="playPauseBtn" onclick="togglePlayPause()">⏸ Pause</button>
+                            <button class="btn btn--outline" onclick="stopAudio()">⏹ Stop</button>
+                        </div>
+                        <div class="timer">
+                            <span>Session Time: </span>
+                            <span id="sessionTime">00:00</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Community Page -->
+    <div id="community-page" class="page hidden">
+        <div class="container">
+            <div class="community-container">
+                <h2 data-aos="fade-down">Community Support & Activities</h2>
+                <p data-aos="fade-down" data-aos-delay="100">Find local meetups and support groups in your area</p>
+
+                <div class="search-section" data-aos="fade-up">
+                    <div class="form-group">
+                        <label class="form-label">Search by location</label>
+                        <input type="text" class="form-control" placeholder="Enter your city or zip code">
+                    </div>
+                    <button class="btn btn--primary">Search Activities</button>
+                </div>
+
+                <div class="activities-section">
+                    <h3 data-aos="fade-up">Upcoming Activities</h3>
+                    <div class="activities-grid">
+                        <div class="activity-card card" data-aos="zoom-in" data-aos-delay="100">
+                            <div class="card__body">
+                                <h4>Depression Support Group</h4>
+                                <p class="location">📍 Community Center</p>
+                                <p class="time">🕐 Tuesdays 7PM</p>
+                                <button class="btn btn--outline btn--full-width">Join Group</button>
+                            </div>
+                        </div>
+                        <div class="activity-card card" data-aos="zoom-in" data-aos-delay="200">
+                            <div class="card__body">
+                                <h4>Meditation Class</h4>
+                                <p class="location">📍 Yoga Studio</p>
+                                <p class="time">🕐 Daily 6AM</p>
+                                <button class="btn btn--outline btn--full-width">Book Session</button>
+                            </div>
+                        </div>
+                        <div class="activity-card card" data-aos="zoom-in" data-aos-delay="300">
+                            <div class="card__body">
+                                <h4>Fitness Bootcamp</h4>
+                                <p class="location">📍 Local Park</p>
+                                <p class="time">🕐 Mon/Wed/Fri 8AM</p>
+                                <button class="btn btn--outline btn--full-width">Sign Up</button>
+                            </div>
+                        </div>
+                        <div class="activity-card card" data-aos="zoom-in" data-aos-delay="400">
+                            <div class="card__body">
+                                <h4>Art Therapy Workshop</h4>
+                                <p class="location">📍 Library</p>
+                                <p class="time">🕐 Saturdays 2PM</p>
+                                <button class="btn btn--outline btn--full-width">Register</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Crisis Support Page -->
+    <div id="crisis-page" class="page hidden">
+        <div class="container">
+            <div class="crisis-container">
+                <div class="emergency-banner" data-aos="fade-down">
+                    <h2>🚨 Crisis Support Resources</h2>
+                    <p>If you're in immediate danger, please call 911</p>
+                </div>
+
+                <div class="hotlines-section">
+                    <h3 data-aos="fade-up">24/7 Support Hotlines</h3>
+                    <div class="hotlines-grid">
+                        <div class="hotline-card card" data-aos="zoom-in" data-aos-delay="100">
+                            <div class="card__body">
+                                <h4>National Suicide Prevention Lifeline</h4>
+                                <div class="phone-number">988</div>
+                                <p class="availability">Available 24/7</p>
+                                <button class="btn btn--primary btn--full-width" onclick="window.open('tel:988')">Call Now</button>
+                            </div>
+                        </div>
+                        <div class="hotline-card card" data-aos="zoom-in" data-aos-delay="200">
+                            <div class="card__body">
+                                <h4>Crisis Text Line</h4>
+                                <div class="phone-number">Text HOME to 741741</div>
+                                <p class="availability">Available 24/7</p>
+                                <button class="btn btn--primary btn--full-width" onclick="window.open('sms:741741?body=HOME')">Text Now</button>
+                            </div>
+                        </div>
+                        <div class="hotline-card card" data-aos="zoom-in" data-aos-delay="300">
+                            <div class="card__body">
+                                <h4>SAMHSA National Helpline</h4>
+                                <div class="phone-number">1-800-662-4357</div>
+                                <p class="availability">Available 24/7</p>
+                                <button class="btn btn--primary btn--full-width" onclick="window.open('tel:18006624357')">Call Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="resources-section">
+                    <h3 data-aos="fade-up">Additional Resources</h3>
+                    <div class="resources-grid">
+                        <div class="resource-card card" data-aos="zoom-in" data-aos-delay="100">
+                            <div class="card__body">
+                                <h4>Find a Therapist</h4>
+                                <p>Connect with licensed mental health professionals in your area</p>
+                                <button class="btn btn--outline btn--full-width">Search Therapists</button>
+                            </div>
+                        </div>
+                        <div class="resource-card card" data-aos="zoom-in" data-aos-delay="200">
+                            <div class="card__body">
+                                <h4>Safety Planning</h4>
+                                <p>Create a personalized safety plan for crisis situations</p>
+                                <button class="btn btn--outline btn--full-width">Create Plan</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script> <!-- AOS JS -->
+    <script>
+        AOS.init(); // Initialize AOS
+    </script>
+</body>
+</html>
